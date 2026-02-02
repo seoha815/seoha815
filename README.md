@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hi, I'm Seoha 🐰
 
-<!--
-**seoha815/seoha815** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Ph.D. student at [Yonsei University], focusing on **Computer Vision** and **Neuro-Symbolic Learning**, with a interest in **semantic segmentation** and **class incremental learning**.
 
-Here are some ideas to get you started:
+### 🔭 Current Focus
+- Hierarchical Prototype-based Representation Learning for Semantic Segmentation  
+- Situation Working Memory for Logical Reasoning with LLMs
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### ⭐ News
+- [ICLR 2026] Hierarchical Prototype Learning for Semantic Segmentation
+
+### 🧠 Research Interests
+- Semantic Segmentation (WSSS / OVSS / CISS)
+- Neuro-symbolic constraints and reasoning
+
+### 📫 Contact
+- Email: [seoha815@yonsei.ac.kr]
+- Homepage: [https://seoha815.github.io/]
+- Lab: [https://sclab.yonsei.ac.kr/]
+
+---
+
+<sub>Open to research collaborations and internships. Feel free to reach out.</sub>
