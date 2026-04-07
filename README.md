@@ -7,6 +7,7 @@ I'm a Ph.D. student at [Yonsei University], focusing on **Computer Vision** and 
 - Situation Working Memory for Logical Reasoning with LLMs
 
 ### ⭐ News
+- [ACL 2026] Injecting Context via Situation Working Memory for Logical Reasoning with LLMs
 - [ICLR 2026] Hierarchical Prototype Learning for Semantic Segmentation
 
 ### 🧠 Research Interests
